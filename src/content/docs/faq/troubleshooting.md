@@ -9,7 +9,9 @@ description: 常见问题与解决方法
 
 **日志。** 查看日志并尝试解决您在其中看到的任何错误，特别是与[标签](/music-providers/local-files/#tagging-files)相关的错误。连接错误通常表明存在网络问题（包括 Adguard 或 pi-hole 的拦截）或容器配置错误。
 
-**复杂网络。** 最常见的问题可能是人们试图在复杂的网络环境中运行 MA。不支持在 VPN 之后、跨子网或 VLAN、防火墙之后、本地 SSL、使用反向代理或在容器中运行（使用我们推荐的 docker compose 时除外）（这或许可以工作，但我们无法为您排查问题，因为 MA 由一个小团队维护，没有资源来解决非 MA 相关的问题）。核心程序中已添加了一些选项，以帮助使用非标准配置的用户，但这些选项不提供支持。请在 Discord 中搜索这些问题，因为用户经常报告此类问题，并发现故障是由他们自己的配置引起的；他们的解决方案可能对您有帮助。有关这些术语的通俗解释，请参阅[网络基础](/faq/networking/)。
+**Complex networks.** One of the most common sources of problems is running MA with complex network configurations. These include running behind VPNs, across subnets or VLANs, behind firewalls, using local SSL or reverse proxies, or inside containers (except when using our recommended Docker Compose configuration). See [Networking Basics](/faq/networking/) for a plain-language explanation of these terms.
+
+These configurations may work, but they are not officially supported and can introduce issues that are difficult to distinguish from application bugs. If you encounter a problem while using one of these configurations, please reproduce it in a supported environment before opening a support request or bug report. We cannot investigate issues that cannot be reproduced on a supported setup. Search Discord for these problems as users have regularly reported these issues and found that it is their setup that was causing the fault; their solution might help you.
 
 **广告拦截器和 DNS 过滤器。** 越来越多的用户报告的问题是由使用 AdGuard、Pi-hole、pfSense 等工具引起的。如果您的问题与无法流媒体播放有关，或者日志中出现与地址无法访问或超时相关的错误，请在寻求帮助之前禁用所有这些工具。仅仅应用一条规则是不够的，必须在完全禁用这些工具的情况下问题仍然存在。
 

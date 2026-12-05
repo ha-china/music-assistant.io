@@ -7,6 +7,9 @@ description: DLNA/UPnP 播放器提供程序（Player Provider）的描述
 
 Music Assistant 支持基于 uPnP/DLNA 的设备。这是一种（算是）向支持的设备流式传输音频的通用标准。由于各制造商对该协议的实现非常不一致，有些播放器工作良好，而另一些则完全无法工作或需要变通方法。除此之外，如果您的设备能够正常工作，您可以享受快速的本地控制、无损音频支持，并且在很多情况下还能显示正在播放媒体的元数据。
 
+> [!IMPORTANT]
+> If your device also supports another protocol, such as [AirPlay](/player-support/airplay/) or [Google Cast](/player-support/google-cast/), use that instead of DLNA. Every manufacturer implements DLNA differently, so problems are common, often need device-specific workarounds, and are low priority to fix. Please don't raise an issue for a DLNA device that can play another way. If DLNA is the only option for your device and playback doesn't work, check the Music Assistant logs for clues and raise an issue with those logs attached.
+
 > [!NOTE]
 > 由于各制造商对 DLNA 协议的实现参差不齐，最有可能正常工作的配置是开启 QUEUE FLOW MODE（队列流动模式）。如果在确保已启用此选项后仍有问题，请逐一尝试每种不同的流式传输配置文件
 
@@ -32,10 +35,9 @@ Music Assistant 支持基于 uPnP/DLNA 的设备。这是一种（算是）向�
 
 ## 已知问题 / 说明
 
-- 某些设备需要特殊的变通方法才能启用播放。如果播放不工作，请查看 Music Assistant 日志寻找线索，并提供这些日志报告问题。遗憾的是，由于解决这些问题比较困难，它们的优先级较低。如果您的设备支持其他协议，请使用该协议，而不要提交问题报告
-- 如果未找到您的设备，请尝试开启 `allow network scan for discovery` 选项。请注意，播放器可能需要长达 5 分钟才能被发现（设备重新开机后也是如此）
-- DLNA 扬声器不支持音频交叉淡入淡出。如果您需要交叉淡入淡出和/或完整的无缝播放支持，必须在播放器设置中启用[队列流动模式](/faq/tech-info/#track-queueing)。启用流动模式可能会解决播放问题，但可能会带来禁用设备上实际物理按钮和/或元数据显示的副作用
-- 可以通过[通用分组](/faq/groups/#universal-groups)将 DLNA 播放器分组，但它们可能无法同步播放
-- 虽然 Sonos 设备严格来说也基于 DLNA，但他们在此之上创建了自己的额外功能层，例如交叉淡入淡出支持和许多其他特性。因此建议在 Music Assistant 中使用 Sonos 播放器提供程序，而不是 DLNA 提供程序。MA 默认禁用所有发现的 Sonos DLNA 设备
-- 为了支持更多的播放器，可以使用不同的流式传输配置文件。如果播放器不工作、流中途停止或有其他播放问题，请更改播放器设置 `HTTP Profile used for sending audio` 并逐一尝试每个选项，直到播放器正常工作
-- 某些播放器（例如 JRiver Media Center、Naim NDX）不支持 FLAC 流，或仅支持特定质量设置的 FLAC（例如 44.1/16）。如果播放命令失败、没有声音或听到失真，请尝试将 `Output Codec to use for streaming audio to the player`（位于播放器设置中的 ADVANCED SETTINGS 下）更改为其他选项之一
+- If your device is not found then try turning on the option `allow network scan for discovery`. Note it can take up to 5 mins for players to be discovered (this also applies if a device is turned back on)
+- DLNA speakers do not support crossfading of audio. If you want crossfade and/or full gapless support, [queue flow mode](/faq/tech-info/#track-queueing) must be enabled in the player's settings. Enabling flow mode may solve playback issues however it might come with the side effect of disabling actual physical buttons and/or display of metadata on the device itself
+- It is possible to group DLNA players via a [Universal Group](/faq/groups/#universal-groups) although they may not play in sync
+- Although Sonos devices are strictly also based on DLNA, they created their own extra layer on top of that such as crossfade support and many other goodies. It is therefore advised to use the Sonos Player provider with Music Assistant instead of the DLNA provider. MA disables any discovered Sonos DLNA devices by default
+- In order to support a greater number of players, different streaming profiles are available. If the player doesn't work, stops mid stream or has other playback issues then change the player setting `HTTP Profile used for sending audio` and try each option until the player works
+- Some players (e.g. JRiver Media Center, Naim NDX) do not support FLAC streams, or only support FLAC at certain quality settings (e.g. 44.1/16). If the play command fails, there is no sound, or you hear distortion, try changing `Output Codec to use for streaming audio to the player` (in the player settings under ADVANCED SETTINGS) to one of the other options

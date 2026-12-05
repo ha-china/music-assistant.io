@@ -67,11 +67,11 @@ Sendspin 仍在发展中，一些播放器和客户端仍在使用其较旧的�
 
 ## 已知问题 / 注意事项
 
-- 许多 Sendspin 设备要求 16 位音频，因此更高分辨率的素材可能会在输出时被转换
-- 暂停、跳转或切换到下一首曲目时，封面会短暂清除
-- Sendspin 设备一次只为一台服务器播放。播放到某台设备会将其移动到当前服务器，即使另一台服务器正在其上播放。被其他服务器使用的设备仍可在此处设置，但配对仅在另一台服务器未在其上播放时有效
-- 播放器必须与 Music Assistant 位于同一网络上才能直接连接。从其他位置收听可通过网页播放器实现，而 Home Assistant Cloud 可提供穿过防火墙的最可靠连接
-- 如果在 Chromecast 设备上使用 Sendspin，请注意，由于缺少报告的元数据，Home Assistant 媒体播放器实体（entity）可能显示“空闲”且没有曲目详细信息，即使音频正在正常播放；请查看 Music Assistant 界面以了解真实播放状态
+- Many Sendspin devices ask for 16 bit audio, so higher resolution material may be converted on the way out
+- Artwork clears briefly when you pause, seek, or move on to the next track
+- A Sendspin device plays for one server at a time. Playing to a device moves it to this server, even while another server is playing on it. A device that another server is using can still be set up here, but pairing only works while the other server is not playing on it
+- Players must be on the same network as Music Assistant to connect directly. Listening from elsewhere works through the web player, and Home Assistant Link gives the most reliable connection through a firewall
+- If using Sendspin on a Chromecast device, be aware that, due to the lack of reported metadata, the Home Assistant media player entity may show 'idle' with no track details even while audio is playing correctly; check the Music Assistant UI for the true playback state
 
 ## 支持的客户端
 

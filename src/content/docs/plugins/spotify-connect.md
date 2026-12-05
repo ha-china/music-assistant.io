@@ -46,7 +46,8 @@ pluginGroup: incoming
 
 ## 已知问题 / 说明
 
-- 要使用 Spotify Connect，所有设备必须连接到同一网络。更多信息请参阅 <a href="https://support.spotify.com/us/article/spotify-connect/" target="_blank" rel="noopener noreferrer">Spotify Connect 支持文章</a>（请注意，该文章中提及的从不同 WiFi 网络访问设备的方式不受支持）
-- 根据播放器自身缓冲情况的不同，在 Spotify 应用中执行操作与听到结果之间可能会有一段短暂延迟，且 Spotify 应用中的进度可能会略微领先于实际音频
-- Music Assistant 无法获知 Spotify 实际交付的编码格式和音质。因此，信号路径显示的是从播放引擎接收到的已解码 PCM 音频（使用 Soloist 时为 44.1 kHz/32-bit）—— 而非 Spotify 源的音质
-- 在复杂的网络环境中，如果遇到播放问题，可能需要设置[流设置（Streams Settings）](/settings/core/#generic)中的 BIND TO 选项
+- To use Spotify Connect, all devices must be connected to the same network. Refer to the <a href="https://support.spotify.com/us/article/spotify-connect/" target="_blank" rel="noopener noreferrer">Spotify Connect Support Article</a> for more information (Note that any reference in that article to accessing devices from different WiFi networks isn't supported)
+- Depending on the player's own buffering there can be a short delay between an action in the Spotify app and hearing the result, and the Spotify app's progress can run slightly ahead of the audio
+- Spotify's delivered encoding and quality are not visible to Music Assistant. The signal path therefore shows the decoded PCM audio as it arrives from the playback engine (44.1 kHz/32-bit with Soloist) — not the quality of Spotify's source
+- In complex network setups, if playback problems are experienced, the BIND TO option in the [Streams Settings](/settings/core/#generic) may need to be set
+- On Docker and Home Assistant installs with the Soloist engine, a Spotify Connect device can be missing from the Spotify app's device list, or hang on "Connecting". Soloist announces each device on every network the host has, including internal Docker networks your phone or computer cannot reach. See the note under [Setting up Spotify Soloist](/music-providers/spotify/#setting-up-spotify-soloist)

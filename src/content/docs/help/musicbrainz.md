@@ -13,10 +13,10 @@ description: 如何添加和修复 Music Assistant 所依赖的 MusicBrainz 数�
 
 Music Assistant 使用 MusicBrainz 来：
 
-- **识别**您的艺术家、专辑和曲目，使来自两个来源的相同项目在您的媒体库中合并为一个项目
-- **链接**项目到您的其他音乐服务，使用存储在 MusicBrainz 上的流媒体链接
-- **补充详细信息**，如生卒日期、国家和录音年份
-- **按作曲家和作品组织古典音乐**。请参阅[古典音乐](/classical/)
+- **identify** your artists, albums and tracks, so the same item from two sources becomes one item in your library
+- **link** items to your other music services, using the streaming links stored on MusicBrainz
+- **fill in details** such as life dates, countries and the year a recording was made
+- **organise classical music** by composer and work
 
 Music Assistant 按以下顺序在 MusicBrainz 上查找项目：您文件标签中的 MusicBrainz ID、MusicBrainz 上的流媒体链接、条形码和 ISRC 代码，最后是按名称搜索。前三种方式是可靠的。按名称搜索则不然，因此在 MusicBrainz 上添加链接和代码能带来最大的改善。
 
@@ -53,7 +53,7 @@ Music Assistant 通过其 MusicBrainz 页面上的链接，将艺术家和专辑
 4. 提交编辑
 
 > [!TIP]
-> Harmony 还可以为 MusicBrainz 上已存在的发行版添加链接。在 Harmony 中粘贴发行版的流媒体链接并按照其建议操作。
+> [Harmony](https://harmony.pulsewidth.org.uk) can also add the links for a release that already exists on MusicBrainz. Paste the release's streaming link in Harmony and follow its suggestions.
 
 单曲也可以有链接。在 MusicBrainz 上打开录音，选择**编辑**，并在**外部链接**下添加曲目链接（例如 `https://open.spotify.com/track/...`）。Music Assistant 在检查曲目的 ISRC 代码之前会先检查其链接，因此即使曲目名称与 MusicBrainz 不同，也能识别该曲目。这对于 Spotify 最为有用，因为 Spotify 不与 Music Assistant 共享 ISRC 代码。每首曲目需要一次编辑，因此对于整张专辑来说，ISRC 代码通常是更快捷的方式。
 
@@ -97,7 +97,7 @@ ISRC 是用于标识录音的代码。Music Assistant 使用它将流媒体曲�
 - 写入乐章标签的选项（乐章名称、乐章编号和乐章总数）
   <!-- TODO exact option name in current Picard -->
 
-如果 Picard 找不到您的专辑，请先使用 Harmony 将其添加到 MusicBrainz。
+If Picard cannot find your album, add it to MusicBrainz first with [Harmony](https://harmony.pulsewidth.org.uk).
 
 ## Music Assistant 何时会看到我的编辑？
 
