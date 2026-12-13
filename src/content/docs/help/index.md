@@ -6,14 +6,14 @@ title: "我想提供帮助"
 
 Music Assistant 是由使用它的人共同构建的。大多数提供帮助的方式都不需要编写代码，因此它们在本页中排在最前面。
 
-Your first contribution doesn't need to be big. A typo fixed, ten strings translated, one question answered on Discord: each of those is a real contribution, and each one teaches you how the project works. Start small, and the next one is easier. You can read further on this page, or find more information on the <a href="https://contributors.music-assistant.io/" target="_blank" rel="noopener noreferrer">Contributors</a> page.
+你的第一次贡献不需要很大。修正一个错别字、翻译十个字符串、在 Discord 上回答一个问题：这些都是实实在在的贡献，而且每一个都会让你了解这个项目是如何运作的。从小处开始，下一次就会更容易。你可以继续阅读本页，或在<a href="https://contributors.music-assistant.io/" target="_blank" rel="noopener noreferrer">贡献者</a>页面查找更多信息。
 
 如果你更希望通过资金支持项目，请参阅本页底部的[捐赠](#donations)。
 
 > [!TIP]
 > **不确定从哪里开始？**
 >
-> 你不需要获得许可就可以开始，但知道该去哪里提问会有所帮助。加入 <a href="https://discord.gg/kaVm8hGpne" target="_blank" rel="noopener noreferrer">Music Assistant Discord</a> 并说明你想帮忙做什么。“我想帮忙做 X，我该从哪里开始？”这是一个非常好的开场白。
+> 你不需要获得许可就可以开始，但知道该去哪里提问会有所帮助。加入 <a href="https://discord.gg/kaVm8hGpne" target="_blank" rel="noopener noreferrer">Music Assistant Discord</a> 并说明你想帮忙做什么。"我想帮忙做 X，我该从哪里开始？"这是一个非常好的开场白。
 >
 > 下面的许多途径都需要使用 GitHub。你只需要一个免费的 <a href="https://github.com/signup" target="_blank" rel="noopener noreferrer">GitHub 账户</a>，而且大多数更改都可以直接在浏览器中完成。
 
@@ -36,7 +36,7 @@ Your first contribution doesn't need to be big. A typo fixed, ten strings transl
 - **你需要：** 一个 GitHub 账户。
 - **从这里开始：** 阅读[故障排除](/faq/troubleshooting/)，搜索<a href="https://github.com/music-assistant/support/issues?q=is%3Aissue" target="_blank" rel="noopener noreferrer">已开启和已关闭的 issue</a>，然后在 <a href="https://github.com/music-assistant/support/issues" target="_blank" rel="noopener noreferrer">issue 跟踪器</a>中开启一个新的 issue。说明你运行的版本和通道、涉及的音乐源和播放器、你执行了什么操作、你的预期是什么，并附上日志。[支持](/support/)页面提供了更多关于在哪里提问的指南。
 
-已经有人报告过了？在现有的 issue 中添加“我也是这样，版本 X，播放器 Y”，或者确认某个修复有效，同样非常有用。不过不要过度：一旦有几个人确认了某个问题，更多的 +1 只会增加噪音。
+已经有人报告过了？在现有的 issue 中添加"我也是这样，版本 X，播放器 Y"，或者确认某个修复有效，同样非常有用。不过不要过度：一旦有几个人确认了某个问题，更多的 +1 只会增加噪音。
 
 使用 AI 帮助撰写报告是可以的，但在发布前请务必阅读和检查，并使用 issue 模板而不是绕过它。看起来像是未经审查的 AI 输出，或者由自动化代理发布的报告，将会被关闭。请参阅 <a href="https://github.com/music-assistant/.github/blob/main/AI_POLICY.md" target="_blank" rel="noopener noreferrer">AI 政策</a>。
 
@@ -62,7 +62,7 @@ Music Assistant 使用 MusicBrainz 来跨源匹配艺术家、专辑和曲目。
 
 ### 帮助他人
 
-在 Discord 或 <a href="https://github.com/orgs/music-assistant/discussions/categories/q-a" target="_blank" rel="noopener noreferrer">GitHub Q&A 讨论区</a>回答问题，指引他人找到正确的页面，或者帮助整理收到的 issue 和功能请求。告诉某人“这个问题已经在 issue #123 中跟踪了”，就能为开发者省去重复工作。
+在 Discord 或 <a href="https://github.com/orgs/music-assistant/discussions/categories/q-a" target="_blank" rel="noopener noreferrer">GitHub Q&A 讨论区</a>回答问题，指引他人找到正确的页面，或者帮助整理收到的 issue 和功能请求。告诉某人"这个问题已经在 issue #123 中跟踪了"，就能为开发者省去重复工作。
 
 - **你需要：** 一个 Discord 或 GitHub 账户。
 - **想做得更多？** 版主们总是欢迎有人帮忙分担报告、请求和问题的处理工作。在 Discord 上联系 <a href="https://github.com/OzGav" target="_blank" rel="noopener noreferrer">OzGav</a>。

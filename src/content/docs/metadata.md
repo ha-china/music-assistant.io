@@ -25,21 +25,21 @@ Music Assistant 依赖两层元数据。**源元数据（source metadata）**来
 
 - **每日后台扫描**：找出缺少元数据或元数据过期的项目，并分小批量刷新，以避免频繁请求免费 API
 - **按需查询**：当某个项目在 UI 中被打开且其元数据已超过 90 天时，在后台安排查询
-- **手动刷新**：通过“更新元数据”（Update metadata）操作进行，可绕过 90 天的限制并立即强制执行全新查询
+- **手动刷新**：通过"更新元数据"（Update metadata）操作进行，可绕过 90 天的限制并立即强制执行全新查询
 
-对于每个项目，会先收集源元数据（经过排序，使文件系统、Plex、Jellyfin 和 Subsonic 等本地提供程序排在流媒体提供程序之前），然后在“从在线元数据提供程序启用元数据获取”（Enable metadata retrieval from online metadata providers）开启（默认）时查询在线元数据提供程序。
+对于每个项目，会先收集源元数据（经过排序，使文件系统、Plex、Jellyfin 和 Subsonic 等本地提供程序排在流媒体提供程序之前），然后在"从在线元数据提供程序启用元数据获取"（Enable metadata retrieval from online metadata providers）开启（默认）时查询在线元数据提供程序。
 
-描述和生平所用的语言可在 [**设置 → 系统 → 元数据**](/settings/core/#metadata) → “首选语言”（Preferred language）下设置。始终以英语作为后备。
+描述和生平所用的语言可在 [**设置 → 系统 → 元数据**](/settings/core/#metadata) → "首选语言"（Preferred language）下设置。始终以英语作为后备。
 
 ## Music Assistant 从本地文件媒体库中读取哪些内容
 
 对于基于本地音乐收藏的媒体库项目，以下内容会在媒体库扫描期间自动读取：
 
-- **Embedded tags** in audio files - title, artists, album, genres, year, MusicBrainz IDs, ISRC, embedded cover art, embedded lyrics, loudness values (`R128_TRACK_GAIN`, `R128_ALBUM_GAIN`, `REPLAYGAIN_TRACK_GAIN`, `REPLAYGAIN_ALBUM_GAIN`), etc. The `genre` tag is applied to the track only; album and artist genres are sourced separately (see below).
-- **`.lrc` sidecar files** with the same name as the audio file, used as synchronized lyrics. This is the format produced by tools such as LRCGET
-- **`artist.nfo`** in an artist folder ([Kodi NFO format](https://kodi.wiki/view/NFO_files)) - title, sort name, biography, genres, MusicBrainz artist ID
-- **`album.nfo`** in an album folder - title, sort name, review (shown as the album's description), year, genres, MusicBrainz release group / album / album-artist IDs
-- **Folder images** (`cover.jpg`, `folder.jpg`, `artist.jpg`, [etc.](/music-providers/local-files/#artwork)) - used as thumbnails and other artwork for albums and artists
+- 音频文件中的**嵌入式标签**——标题、艺术家、专辑、流派、年份、MusicBrainz ID、ISRC、嵌入式封面图片、嵌入式歌词、响度值（`R128_TRACK_GAIN`、`R128_ALBUM_GAIN`、`REPLAYGAIN_TRACK_GAIN`、`REPLAYGAIN_ALBUM_GAIN`）等。`genre` 标签仅应用于曲目；专辑和艺术家的流派另行获取（见下文）。
+- 与音频文件同名的 **`.lrc` 附属文件**，用作同步歌词。这是 LRCGET 等工具生成的格式
+- 艺术家文件夹中的 **`artist.nfo`**（[Kodi NFO 格式](https://kodi.wiki/view/NFO_files)）——标题、排序名称、生平、流派、MusicBrainz 艺术家 ID
+- 专辑文件夹中的 **`album.nfo`**——标题、排序名称、评论（显示为专辑的描述）、年份、流派、MusicBrainz 发行组 / 专辑 / 专辑艺术家 ID
+- **文件夹图片**（`cover.jpg`、`folder.jpg`、`artist.jpg`、[等](/music-providers/local-files/#artwork)）——用作专辑和艺术家的缩略图及其他封面图片
 
 这些内容属于源元数据层，并且始终优先于在线查询。它们也是解决在线匹配问题最可靠的方式：在标签或 `.nfo` 文件中添加 MusicBrainz ID 后，该项目的其余在线提供程序会立即解锁。
 
@@ -60,8 +60,8 @@ Music Assistant 依赖两层元数据。**源元数据（source metadata）**来
 - `.nfo` 文件绝不会被创建或修改
 
 当具备写入权限时，例外情况如下：
-- [响度分析](../audio-analysis/loudness-analysis)提供程序的可选设置“将 REPLAYGAIN_TRACK_GAIN 标签写回文件”（Write REPLAYGAIN_TRACK_GAIN tags back to files，默认**关闭**）；详情请参阅其页面
-- [AcoustID Lookup](../audio-analysis/acoustid) 提供程序的可选设置“将 AcoustID/MusicBrainz 标签写回文件”（Write AcoustID/MusicBrainz tags back to files，默认**关闭**）；详情请参阅其页面
+- [响度分析](../audio-analysis/loudness-analysis)提供程序的可选设置"将 REPLAYGAIN_TRACK_GAIN 标签写回文件"（Write REPLAYGAIN_TRACK_GAIN tags back to files，默认**关闭**）；详情请参阅其页面
+- [AcoustID Lookup](../audio-analysis/acoustid) 提供程序的可选设置"将 AcoustID/MusicBrainz 标签写回文件"（Write AcoustID/MusicBrainz tags back to files，默认**关闭**）；详情请参阅其页面
 
 ## 提供程序摘要
 
@@ -76,4 +76,4 @@ Music Assistant 依赖两层元数据。**源元数据（source metadata）**来
 | **Genius Lyrics** | 非同步歌词的后备来源（可选）。 | 曲目名称 + 艺术家 |
 | **Wikipedia** | 多语言艺术家生平，在可用时以你的首选语言提供。 | 艺术家 MBID（用于通过 Wikidata 解析对应的 Wikipedia 条目） |
 
-各个元数据来源可以在 **设置 → 元数据提供程序** 中单独关闭，也可以通过[设置](/settings/core/#metadata)中的“从在线元数据提供程序启用元数据获取”一次性全部关闭。
+各个元数据来源可以在 **设置 → 元数据提供程序** 中单独关闭，也可以通过[设置](/settings/core/#metadata)中的"从在线元数据提供程序启用元数据获取"一次性全部关闭。
