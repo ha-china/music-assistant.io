@@ -35,11 +35,11 @@ Music Assistant 依赖两层元数据。**源元数据（source metadata）**来
 
 对于基于本地音乐收藏的媒体库项目，以下内容会在媒体库扫描期间自动读取：
 
-- 音频文件中的**嵌入式标签**——标题、艺术家、专辑、流派、年份、MusicBrainz ID、ISRC、嵌入式封面图、嵌入式歌词、响度值（`R128_TRACK_GAIN`、`R128_ALBUM_GAIN`、`REPLAYGAIN_TRACK_GAIN`、`REPLAYGAIN_ALBUM_GAIN`）等。`genre` 标签仅应用于曲目；专辑和艺术家流派单独获取（见下文）。
-- 与音频文件同名的 **`.lrc` 边车文件**，用作同步歌词。这是 LRCGET 等工具生成的格式
-- 艺术家文件夹中的 **`artist.nfo`**（[Kodi NFO 格式](https://kodi.wiki/view/NFO_files)）——标题、排序名称、生平、流派、MusicBrainz 艺术家 ID
-- 专辑文件夹中的 **`album.nfo`**——标题、排序名称、评论、年份、流派、MusicBrainz 发行组 / 专辑 / 专辑艺术家 ID
-- **文件夹图片**（`cover.jpg`、`folder.jpg`、`artist.jpg`、[等](/music-providers/local-files/#artwork)）——用作专辑和艺术家的缩略图及其他封面图片
+- **Embedded tags** in audio files - title, artists, album, genres, year, MusicBrainz IDs, ISRC, embedded cover art, embedded lyrics, loudness values (`R128_TRACK_GAIN`, `R128_ALBUM_GAIN`, `REPLAYGAIN_TRACK_GAIN`, `REPLAYGAIN_ALBUM_GAIN`), etc. The `genre` tag is applied to the track only; album and artist genres are sourced separately (see below).
+- **`.lrc` sidecar files** with the same name as the audio file, used as synchronized lyrics. This is the format produced by tools such as LRCGET
+- **`artist.nfo`** in an artist folder ([Kodi NFO format](https://kodi.wiki/view/NFO_files)) - title, sort name, biography, genres, MusicBrainz artist ID
+- **`album.nfo`** in an album folder - title, sort name, review (shown as the album's description), year, genres, MusicBrainz release group / album / album-artist IDs
+- **Folder images** (`cover.jpg`, `folder.jpg`, `artist.jpg`, [etc.](/music-providers/local-files/#artwork)) - used as thumbnails and other artwork for albums and artists
 
 这些内容属于源元数据层，并且始终优先于在线查询。它们也是解决在线匹配问题最可靠的方式：在标签或 `.nfo` 文件中添加 MusicBrainz ID 后，该项目的其余在线提供程序会立即解锁。
 

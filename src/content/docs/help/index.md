@@ -6,7 +6,7 @@ title: "我想提供帮助"
 
 Music Assistant 是由使用它的人共同构建的。大多数提供帮助的方式都不需要编写代码，因此它们在本页中排在最前面。
 
-你的第一次贡献不需要很大。修复一个错别字、翻译十个字符串、在 Discord 上回答一个问题：每一次都是真正的贡献，每一次都能让你了解项目是如何运作的。从小事做起，下一次就会更容易。
+Your first contribution doesn't need to be big. A typo fixed, ten strings translated, one question answered on Discord: each of those is a real contribution, and each one teaches you how the project works. Start small, and the next one is easier. You can read further on this page, or find more information on the <a href="https://contributors.music-assistant.io/" target="_blank" rel="noopener noreferrer">Contributors</a> page.
 
 如果你更希望通过资金支持项目，请参阅本页底部的[捐赠](#donations)。
 

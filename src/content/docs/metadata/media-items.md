@@ -26,13 +26,14 @@ MusicBrainz 艺术家 ID 是解锁所有在线艺术家丰富信息的关键。�
 
 | 元数据类型 | 来源 |
 | --- | --- |
-| 名称、排序名称、年份、专辑类型 | 文件标签、`album.nfo`、音乐提供者 |
-| 流派 | `album.nfo`、音乐提供者、**The Audio DB**，当文件系统提供者的 `Propagate track genres` 选项启用时，从曲目标签派生 |
-| MusicBrainz 发行组 / 专辑 ID | 文件标签、`album.nfo`、音乐提供者 |
-| 描述 / 评论 | `album.nfo` (`<review>`)、音乐提供者、**The Audio DB** |
-| 风格、情绪、厂牌 | **The Audio DB** |
-| 链接（Wikipedia、AllMusic、Last.fm、社交） | **The Audio DB** |
-| 封面、光盘艺术图 | 请参阅[艺术图](/metadata/artwork) |
+| Name, sort name, year, album type | File tags, `album.nfo`, music providers |
+| Genres | `album.nfo`, music providers, **The Audio DB**, derived from track tags when the filesystem provider's `Propagate track genres` option is enabled |
+| MusicBrainz Release Group / Album ID | File tags, `album.nfo`, music providers |
+| Description | `album.nfo` (`<review>`), music providers, **The Audio DB** |
+| Review | **The Audio DB** |
+| Style, mood, label | **The Audio DB** |
+| Links (Wikipedia, AllMusic, Last.fm, social) | **The Audio DB** |
+| Front cover, disc art | See [Artwork](/metadata/artwork) |
 
 ## 曲目
 

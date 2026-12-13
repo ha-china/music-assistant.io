@@ -16,7 +16,7 @@ YouTube Music 是 Google 的流媒体服务，构建于 YouTube 之上。除了�
 > 请注意，YouTube 不提供用于获取数据和流的官方 API，这意味着一切均基于尽力而为（best-effort）的原则构建。在使用此音源时会出现意外行为。因此，如果您还有其他流媒体音源，使用那个可能会比使用这个更方便。
 
 > [!NOTE]
-> 不支持免费账户。
+> You need YouTube Music Premium, either on its own or as part of YouTube Premium. Free accounts and YouTube Premium Lite do not include YouTube Music Premium and are not supported. Without it, adding the source fails with `User does not have Youtube Music Premium`. If you do have it, check that the cookie comes from that account.
 
 ## Features
 
